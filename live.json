@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-03",
   "ads": {
     "enabled": true,
     "blockedManufacturers": []
@@ -32,10 +32,10 @@
     ]
   },
   "fuel": {
-    "week": "47. týden 2026",
-    "natural95": 39.44,
-    "diesel": 44.4,
-    "lpg": 26.33,
+    "week": "48. týden 2026",
+    "natural95": 38.35,
+    "diesel": 43.41,
+    "lpg": 26.32,
     "source": "ČSÚ"
   },
   "leaflets": {
